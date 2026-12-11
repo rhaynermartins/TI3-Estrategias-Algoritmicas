@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Se você usar este projeto de pesquisa como referência, cite-o conforme os metadados abaixo."
+title: "Estratégias Algorítmicas em Bancos de Dados: Complexidade e Critérios de Seleção"
+abstract: >-
+  Uma mesma operação de consulta pode ser executada por diferentes algoritmos.
+  Este projeto relaciona complexidade algorítmica e critérios de custo na seleção
+  de estratégias por um SGBD. A análise de seis trabalhos fundamenta uma
+  metodologia bibliográfica, documental e comparativa para um sistema, uma versão
+  e uma operação ainda a definir. Esperam-se caracterizações técnicas e explicações
+  dos critérios de seleção apoiadas em evidências. Cenários sintéticos de junção
+  ilustram a aplicação do método. O projeto inclui um cronograma e discute as
+  limitações da contribuição prevista, sem apresentar medições experimentais próprias.
+authors:
+  - family-names: "Araújo"
+    given-names: "Rhayner Moura Martins Da Silva"
+    affiliation: "PUC Minas"
+  - family-names: "Krueger"
+    given-names: "Henrique Pimenta"
+    affiliation: "PUC Minas"
+keywords:
+  - "Complexidade algorítmica"
+  - "Sistemas gerenciadores de bancos de dados"
+  - "Processamento de consultas"
+  - "Otimização de consultas"
+  - "Planos de execução"
+url: "https://github.com/rhaynermartins/TI3-Estrategias-Algoritmicas"
+version: "1.0.0"
+date-released: 2026-12-11
+preferred-citation:
+  type: unpublished
+  title: "Estratégias Algorítmicas em Bancos de Dados: Complexidade e Critérios de Seleção"
+  authors:
+    - family-names: "Araújo"
+      given-names: "Rhayner Moura Martins Da Silva"
+      affiliation: "PUC Minas"
+    - family-names: "Krueger"
+      given-names: "Henrique Pimenta"
+      affiliation: "PUC Minas"
+  year: 2026
+  url: "https://github.com/rhaynermartins/TI3-Estrategias-Algoritmicas"
